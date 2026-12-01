@@ -114,7 +114,7 @@ StayEase/
 - Git
 
 
-GitHub: https://github.com/gargipr04-svg
+GitHub: https://github.com/gargipr04-svg/StayEase-Hotel-Booking-Portal.git 
 
 ---
 
